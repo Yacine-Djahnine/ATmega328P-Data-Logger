@@ -1,0 +1,16 @@
+# KiCad backups, caches and local state
+*-backups/
+fp-info-cache
+*.kicad_prl
+_autosave-*
+*-bak
+*.bak
+*.lck
+*-cache.lib
+*-rescue.lib
+
+# Manufacturing outputs (regenerated from the PCB)
+manufacturing/gerbers/
+
+# Reference material
+datasheets/
