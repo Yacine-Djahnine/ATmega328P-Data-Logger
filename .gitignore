@@ -3,14 +3,27 @@
 fp-info-cache
 *.kicad_prl
 _autosave-*
+\#auto_saved_files#
+.history/
+~*
+*.tmp
 *-bak
 *.bak
 *.lck
 *-cache.lib
 *-rescue.lib
 
+# Autorouter and netlist exports
+*.net
+*.dsn
+*.ses
+
 # Manufacturing outputs (regenerated from the PCB)
-manufacturing/gerbers/
+**/manufacturing/gerbers/
 
 # Reference material
 datasheets/
+
+# Windows files
+Thumbs.db
+desktop.ini

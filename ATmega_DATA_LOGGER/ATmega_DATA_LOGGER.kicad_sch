@@ -152,10 +152,12 @@
 		)
 		(uuid "01f16fdf-aedc-4c2b-aefe-a8dd1114fbf7")
 		(property "Sheetname" "Real Time Clock"
-			(at 90.17 67.7946 0)
+			(at 90.17 67.4296 0)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 2 2)
+					(thickness 0.4)
+					(bold yes)
 				)
 				(justify left bottom)
 			)
@@ -205,10 +207,12 @@
 		)
 		(uuid "70d9a5b3-814a-478d-851f-b17f46cd1c07")
 		(property "Sheetname" "EEPROM"
-			(at 135.89 107.2384 0)
+			(at 135.89 106.8734 0)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 2 2)
+					(thickness 0.4)
+					(bold yes)
 				)
 				(justify left bottom)
 			)
@@ -258,10 +262,12 @@
 		)
 		(uuid "d86c7253-2884-47bd-8ae2-e00565b09c20")
 		(property "Sheetname" "Header_Connectors"
-			(at 184.15 65.3284 0)
+			(at 184.15 64.9634 0)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 2 2)
+					(thickness 0.4)
+					(bold yes)
 				)
 				(justify left bottom)
 			)
@@ -351,10 +357,12 @@
 		)
 		(uuid "e3ea58b2-c1b0-4033-bff8-67663c4eebe0")
 		(property "Sheetname" "MCU_main"
-			(at 134.62 65.2546 0)
+			(at 134.62 64.8896 0)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 2 2)
+					(thickness 0.4)
+					(bold yes)
 				)
 				(justify left bottom)
 			)

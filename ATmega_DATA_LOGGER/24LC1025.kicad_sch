@@ -2,7 +2,7 @@
 	(version 20250114)
 	(generator "eeschema")
 	(generator_version "9.0")
-	(uuid "4ebea451-a81c-47bc-857a-fc7aefb4ec95")
+	(uuid "9e1f91da-46ec-433e-8426-e4b2573a9ed4")
 	(paper "A4")
 	(title_block
 		(title "${project_name}")
