@@ -13,6 +13,151 @@
 		(comment 4 "${Engineer}")
 	)
 	(lib_symbols)
+	(bus_alias "I2C_BUS"
+		(members "SCL" "SDA")
+	)
+	(bus_alias "SERIAL"
+		(members "TX" "RX" "RESET")
+	)
+	(bus_alias "SPI_BUS"
+		(members "MOSI" "MISO" "SS" "SCK")
+	)
+	(sheet
+		(at 124.46 113.03)
+		(size 20.32 24.13)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.3)
+			(type solid)
+			(color 100 0 0 1)
+		)
+		(fill
+			(color 164 255 182 1.0000)
+		)
+		(uuid "01f16fdf-aedc-4c2b-aefe-a8dd1114fbf7")
+		(property "Sheetname" "Real Time Clock"
+			(at 124.46 112.2446 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "DS1337S_RTC.kicad_sch"
+			(at 124.46 137.8184 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "ATmega_DATA_LOGGER"
+				(path "/6dae9b44-0180-4868-9ba8-a26e33ed43cd"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 124.46 82.55)
+		(size 34.29 21.59)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.3)
+			(type solid)
+			(color 100 0 0 1)
+		)
+		(fill
+			(color 241 229 255 1.0000)
+		)
+		(uuid "e3ea58b2-c1b0-4033-bff8-67663c4eebe0")
+		(property "Sheetname" "MCU_main"
+			(at 124.46 81.7646 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "ATmega328P.kicad_sch"
+			(at 124.46 104.7984 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "D[2..7]" passive
+			(at 158.75 88.9 0)
+			(uuid "aa3b847a-70f5-4342-a8ce-f5648b9a966e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "A[0..3]" passive
+			(at 158.75 95.25 0)
+			(uuid "e7f47c40-6fd0-4b02-85c0-6e52480b96eb")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SPI{SPI_BUS}" passive
+			(at 124.46 87.63 180)
+			(uuid "bfe5100d-4f41-4485-a0f3-7291212cbe44")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "UART{SERIAL}" passive
+			(at 124.46 91.44 180)
+			(uuid "6deafbf1-308a-413c-ace3-b43db48c9cb7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "I2C{I2C_BUS}" passive
+			(at 124.46 95.25 180)
+			(uuid "36224228-2b6b-4a89-b7f6-10080961aece")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "ATmega_DATA_LOGGER"
+				(path "/6dae9b44-0180-4868-9ba8-a26e33ed43cd"
+					(page "2")
+				)
+			)
+		)
+	)
 	(sheet_instances
 		(path "/"
 			(page "1")

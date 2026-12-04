@@ -1,0 +1,16 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "5fc34862-95ff-49ee-aa33-f9bac04ddaa8")
+	(paper "A4")
+	(title_block
+		(title "${project_name}")
+		(date "2026-12-02")
+		(rev "Rev 1.0")
+		(company "AMR Lab")
+		(comment 3 "${Supervisor}")
+		(comment 4 "${Engineer}")
+	)
+	(lib_symbols)
+)

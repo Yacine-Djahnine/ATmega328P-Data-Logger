@@ -420,6 +420,14 @@
     [
       "6dae9b44-0180-4868-9ba8-a26e33ed43cd",
       "Root"
+    ],
+    [
+      "e3ea58b2-c1b0-4033-bff8-67663c4eebe0",
+      "MCU_main"
+    ],
+    [
+      "01f16fdf-aedc-4c2b-aefe-a8dd1114fbf7",
+      "Real Time Clock"
     ]
   ],
   "text_variables": {
