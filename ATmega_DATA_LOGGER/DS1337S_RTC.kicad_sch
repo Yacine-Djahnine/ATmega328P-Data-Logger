@@ -1084,6 +1084,24 @@
 		(color 0 0 0 0)
 		(uuid "a6674beb-88fd-43c1-90ae-f072a5801a53")
 	)
+	(junction
+		(at 66.04 87.63)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ac089cd7-dd0c-46e8-9218-dd9c4dc3a65d")
+	)
+	(junction
+		(at 66.04 97.79)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "bc7389fa-7925-40de-9d04-33f4c8014af8")
+	)
+	(junction
+		(at 38.1 97.79)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "cf758c59-27e9-4236-8221-6076f3cf4d1f")
+	)
 	(bus_entry
 		(at 250.19 133.35)
 		(size -2.54 2.54)
@@ -1134,6 +1152,16 @@
 	)
 	(wire
 		(pts
+			(xy 54.61 87.63) (xy 66.04 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "366355e9-3a5e-4442-ba45-3a7debbf1b43")
+	)
+	(wire
+		(pts
 			(xy 170.18 93.98) (xy 191.77 93.98)
 		)
 		(stroke
@@ -1151,6 +1179,16 @@
 			(type default)
 		)
 		(uuid "3a5f6601-3a49-4e71-a199-7f1997de9f67")
+	)
+	(wire
+		(pts
+			(xy 38.1 100.33) (xy 38.1 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4189590b-f5e9-4b28-9423-48c0adec44de")
 	)
 	(wire
 		(pts
@@ -1181,6 +1219,16 @@
 			(type default)
 		)
 		(uuid "5eaf8f0d-c1ac-4f50-a7bd-cc82d7b1363e")
+	)
+	(wire
+		(pts
+			(xy 54.61 97.79) (xy 66.04 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "62c3e8d9-21b4-408f-8ae9-556ffd9d7f9c")
 	)
 	(wire
 		(pts
@@ -1221,6 +1269,16 @@
 			(type default)
 		)
 		(uuid "7c70d8c7-2a62-4b39-b165-7433ab16236b")
+	)
+	(wire
+		(pts
+			(xy 38.1 87.63) (xy 46.99 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "808b10c3-b03d-4bdc-aaf0-e5932fe6b661")
 	)
 	(wire
 		(pts
@@ -1354,6 +1412,16 @@
 	)
 	(wire
 		(pts
+			(xy 38.1 97.79) (xy 46.99 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d1f3550f-f622-4bd1-851b-b281a6748f20")
+	)
+	(wire
+		(pts
 			(xy 81.28 91.44) (xy 99.06 91.44)
 		)
 		(stroke
@@ -1371,6 +1439,16 @@
 			(type default)
 		)
 		(uuid "d4896074-e273-4833-bbf5-55a32aec86f8")
+	)
+	(wire
+		(pts
+			(xy 38.1 97.79) (xy 38.1 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e5736959-37c7-4be3-b1e8-686c637e788c")
 	)
 	(wire
 		(pts
@@ -1538,7 +1616,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "Crystal"
+		(property "Value" "32.760 KHz"
 			(at 69.85 93.9799 90)
 			(effects
 				(font
@@ -1547,7 +1625,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "CRYSTAL_327680Hz_12.5PF_SMD:CRYSTAL 32.7680KHZ  SMD"
 			(at 66.04 92.71 0)
 			(effects
 				(font
@@ -1556,7 +1634,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://abracon.com/Resonators/ABS07.pdf"
 			(at 66.04 92.71 0)
 			(effects
 				(font
@@ -1565,8 +1643,34 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Two pin crystal"
+		(property "Description" "32.768 kHz ±20ppm Crystal 12.5pF 70 kOhms 2-SMD, No Lead"
 			(at 66.04 92.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Purpose" ""
+			(at 66.04 92.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "ABS07-32.768KHZ-T"
+			(at 66.04 92.71 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "supplier" "535-9542-2-ND"
+			(at 66.04 92.71 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1650,6 +1754,108 @@
 			(project ""
 				(path "/6dae9b44-0180-4868-9ba8-a26e33ed43cd/01f16fdf-aedc-4c2b-aefe-a8dd1114fbf7"
 					(reference "#PWR013")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 50.8 97.79 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "2042a9b4-4b0c-49f4-b77b-7e21bbc50dbd")
+		(property "Reference" "C7"
+			(at 50.8 102.108 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "17pF"
+			(at 50.8 104.14 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder"
+			(at 54.61 96.8248 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GJM1555C1H170FB01-01A-EN_PDF_CERAMICCAPACITORSMD"
+			(at 50.8 97.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "17 pF ±1% 50V Ceramic Capacitor C0G, NP0 0402 (1005 Metric)"
+			(at 50.8 97.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Purpose" ""
+			(at 50.8 97.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GJM1555C1H170FB01D"
+			(at 50.8 97.79 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier" "490-GJM1555C1H170FB01DTR-ND"
+			(at 50.8 97.79 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Price" "$0.15"
+			(at 50.8 97.79 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "a5c6c3c9-83df-44a3-81dd-a77d74f88a6d")
+		)
+		(pin "1"
+			(uuid "3f3f3ee0-08aa-4838-8533-834e1ede002e")
+		)
+		(instances
+			(project "ATmega_DATA_LOGGER"
+				(path "/6dae9b44-0180-4868-9ba8-a26e33ed43cd/01f16fdf-aedc-4c2b-aefe-a8dd1114fbf7"
+					(reference "C7")
 					(unit 1)
 				)
 			)
@@ -1746,7 +1952,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 			(at 98.298 78.74 90)
 			(effects
 				(font
@@ -1850,7 +2056,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
 			(at 185.1152 114.3 0)
 			(effects
 				(font
@@ -2002,6 +2208,175 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 38.1 100.33 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "55711303-d075-4e44-955c-052932cbb8af")
+		(property "Reference" "#PWR027"
+			(at 38.1 106.68 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 38.1 105.41 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 38.1 100.33 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 38.1 100.33 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 38.1 100.33 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "0a49bd52-38ba-48a9-be45-f2702b4c929b")
+		)
+		(instances
+			(project "ATmega_DATA_LOGGER"
+				(path "/6dae9b44-0180-4868-9ba8-a26e33ed43cd/01f16fdf-aedc-4c2b-aefe-a8dd1114fbf7"
+					(reference "#PWR027")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 50.8 87.63 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "5dad5d80-7191-46a4-925a-98d2ac70a991")
+		(property "Reference" "C6"
+			(at 50.8 80.01 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "17pF"
+			(at 50.8 82.55 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder"
+			(at 54.61 86.6648 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GJM1555C1H170FB01-01A-EN_PDF_CERAMICCAPACITORSMD"
+			(at 50.8 87.63 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "17 pF ±1% 50V Ceramic Capacitor C0G, NP0 0402 (1005 Metric)"
+			(at 50.8 87.63 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Purpose" ""
+			(at 50.8 87.63 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GJM1555C1H170FB01D"
+			(at 50.8 87.63 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier" "490-GJM1555C1H170FB01DTR-ND"
+			(at 50.8 87.63 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Price" "$0.15"
+			(at 50.8 87.63 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "cba897ea-a53b-4a07-8a17-dee1b6199a89")
+		)
+		(pin "1"
+			(uuid "3fb49bec-dd7a-4e6a-9c2e-955ccc64609a")
+		)
+		(instances
+			(project ""
+				(path "/6dae9b44-0180-4868-9ba8-a26e33ed43cd/01f16fdf-aedc-4c2b-aefe-a8dd1114fbf7"
+					(reference "C6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "DS1337S:ds1337s+")
 		(at 99.06 91.44 0)
 		(unit 1)
@@ -2122,7 +2497,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 			(at 193.548 83.82 90)
 			(effects
 				(font

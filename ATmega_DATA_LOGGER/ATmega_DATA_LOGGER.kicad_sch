@@ -23,14 +23,30 @@
 		(members "MOSI" "MISO" "SS" "SCK")
 	)
 	(junction
-		(at 116.84 95.25)
+		(at 127 95.25)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "39b65cdf-259c-4187-a998-3626c6eb2b3d")
+	)
+	(junction
+		(at 127 81.28)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "63509462-e462-43b1-b513-bba2a16829f9")
 	)
 	(bus
 		(pts
-			(xy 125.73 128.27) (xy 116.84 128.27)
+			(xy 168.91 85.09) (xy 184.15 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "193b53b4-0de6-4a98-bf58-763cbd0746e7")
+	)
+	(bus
+		(pts
+			(xy 135.89 114.3) (xy 127 114.3)
 		)
 		(stroke
 			(width 0)
@@ -40,7 +56,17 @@
 	)
 	(bus
 		(pts
-			(xy 116.84 95.25) (xy 124.46 95.25)
+			(xy 168.91 78.74) (xy 184.15 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "38cab3cd-9dea-4b23-898f-40344b2fa77e")
+	)
+	(bus
+		(pts
+			(xy 127 81.28) (xy 134.62 81.28)
 		)
 		(stroke
 			(width 0)
@@ -50,7 +76,7 @@
 	)
 	(bus
 		(pts
-			(xy 100.33 95.25) (xy 116.84 95.25)
+			(xy 110.49 81.28) (xy 127 81.28)
 		)
 		(stroke
 			(width 0)
@@ -60,7 +86,27 @@
 	)
 	(bus
 		(pts
-			(xy 116.84 128.27) (xy 116.84 95.25)
+			(xy 168.91 74.93) (xy 184.15 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ac261154-07ee-4ddb-84a3-f6495c05957b")
+	)
+	(bus
+		(pts
+			(xy 127 95.25) (xy 184.15 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bd92457b-912c-47bf-af65-0f4275a07386")
+	)
+	(bus
+		(pts
+			(xy 127 114.3) (xy 127 95.25)
 		)
 		(stroke
 			(width 0)
@@ -68,8 +114,28 @@
 		)
 		(uuid "daa507e9-9aaa-4d65-ba4b-8e826132b66f")
 	)
+	(bus
+		(pts
+			(xy 127 95.25) (xy 127 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e28b7ec0-39a6-4716-958a-b3fc953fe412")
+	)
+	(bus
+		(pts
+			(xy 168.91 87.63) (xy 184.15 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f5d999b4-c547-4054-b28d-dc73638420f3")
+	)
 	(sheet
-		(at 80.01 82.55)
+		(at 90.17 68.58)
 		(size 20.32 24.13)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -86,7 +152,7 @@
 		)
 		(uuid "01f16fdf-aedc-4c2b-aefe-a8dd1114fbf7")
 		(property "Sheetname" "Real Time Clock"
-			(at 80.01 81.7646 0)
+			(at 90.17 67.7946 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -95,7 +161,7 @@
 			)
 		)
 		(property "Sheetfile" "DS1337S_RTC.kicad_sch"
-			(at 80.01 107.3384 0)
+			(at 90.17 93.3684 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -104,7 +170,7 @@
 			)
 		)
 		(pin "I2C{I2C_BUS}" passive
-			(at 100.33 95.25 0)
+			(at 110.49 81.28 0)
 			(uuid "85802eab-5229-4bfe-b5fd-c2efdc7f927d")
 			(effects
 				(font
@@ -122,7 +188,7 @@
 		)
 	)
 	(sheet
-		(at 125.73 121.92)
+		(at 135.89 107.95)
 		(size 20.32 21.59)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -139,7 +205,7 @@
 		)
 		(uuid "70d9a5b3-814a-478d-851f-b17f46cd1c07")
 		(property "Sheetname" "EEPROM"
-			(at 125.73 121.2084 0)
+			(at 135.89 107.2384 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -148,7 +214,7 @@
 			)
 		)
 		(property "Sheetfile" "24LC1025.kicad_sch"
-			(at 125.73 144.0946 0)
+			(at 135.89 130.1246 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -157,7 +223,7 @@
 			)
 		)
 		(pin "I2C{I2C_BUS}" passive
-			(at 125.73 128.27 180)
+			(at 135.89 114.3 180)
 			(uuid "baf6ffd7-e021-4418-a101-d44cef590d8d")
 			(effects
 				(font
@@ -175,8 +241,8 @@
 		)
 	)
 	(sheet
-		(at 173.99 82.55)
-		(size 22.86 21.59)
+		(at 184.15 66.04)
+		(size 22.86 31.75)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -192,7 +258,7 @@
 		)
 		(uuid "d86c7253-2884-47bd-8ae2-e00565b09c20")
 		(property "Sheetname" "Header_Connectors"
-			(at 173.99 81.8384 0)
+			(at 184.15 65.3284 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -201,12 +267,62 @@
 			)
 		)
 		(property "Sheetfile" "Headers.kicad_sch"
-			(at 173.99 104.7246 0)
+			(at 184.15 98.3746 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left top)
+			)
+		)
+		(pin "A[0..3]" passive
+			(at 184.15 78.74 180)
+			(uuid "fc4d653a-c862-4447-bc3a-3ec14ed90cc0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SPI{SPI_BUS}" passive
+			(at 184.15 87.63 180)
+			(uuid "85a7b08a-69fd-4073-b5cf-f25df21acbb6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "UART{SERIAL}" passive
+			(at 184.15 85.09 180)
+			(uuid "4efd6e88-d033-42f4-bf70-609963b111f6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "I2C{I2C_BUS}" passive
+			(at 184.15 95.25 180)
+			(uuid "d361ceb3-ceef-419b-8e41-d896d591bb65")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "D[2..9]" passive
+			(at 184.15 74.93 180)
+			(uuid "f48ea90a-4273-4316-a1e8-8125e6c8c280")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 		(instances
@@ -218,8 +334,8 @@
 		)
 	)
 	(sheet
-		(at 124.46 82.55)
-		(size 34.29 21.59)
+		(at 134.62 66.04)
+		(size 34.29 24.13)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -235,7 +351,7 @@
 		)
 		(uuid "e3ea58b2-c1b0-4033-bff8-67663c4eebe0")
 		(property "Sheetname" "MCU_main"
-			(at 124.46 81.7646 0)
+			(at 134.62 65.2546 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -244,7 +360,7 @@
 			)
 		)
 		(property "Sheetfile" "ATmega328P.kicad_sch"
-			(at 124.46 104.7984 0)
+			(at 134.62 90.8284 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -252,18 +368,8 @@
 				(justify left top)
 			)
 		)
-		(pin "D[2..7]" passive
-			(at 158.75 88.9 0)
-			(uuid "aa3b847a-70f5-4342-a8ce-f5648b9a966e")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
 		(pin "A[0..3]" passive
-			(at 158.75 95.25 0)
+			(at 168.91 78.74 0)
 			(uuid "e7f47c40-6fd0-4b02-85c0-6e52480b96eb")
 			(effects
 				(font
@@ -273,33 +379,43 @@
 			)
 		)
 		(pin "SPI{SPI_BUS}" passive
-			(at 124.46 87.63 180)
+			(at 168.91 87.63 0)
 			(uuid "bfe5100d-4f41-4485-a0f3-7291212cbe44")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 		(pin "UART{SERIAL}" passive
-			(at 124.46 91.44 180)
+			(at 168.91 85.09 0)
 			(uuid "6deafbf1-308a-413c-ace3-b43db48c9cb7")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 		(pin "I2C{I2C_BUS}" passive
-			(at 124.46 95.25 180)
+			(at 134.62 81.28 180)
 			(uuid "36224228-2b6b-4a89-b7f6-10080961aece")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left)
+			)
+		)
+		(pin "D[2..9]" passive
+			(at 168.91 74.93 0)
+			(uuid "410ceab4-8554-497c-b2d4-60c715ecdd57")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
 		)
 		(instances

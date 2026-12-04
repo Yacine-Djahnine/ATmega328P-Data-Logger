@@ -1,4 +1,6 @@
 (fp_lib_table
   (version 7)
-  (lib (name "DS1337S")(type "KiCad")(uri "C:/Users/ALEM/Desktop/MCU Data Logger/Libraries/Footprints/DS1337S.pretty")(options "")(descr ""))
+  (lib (name "DS1337S")(type "KiCad")(uri "${KIPRJMOD}/../Libraries/Footprints/DS1337S.pretty")(options "")(descr ""))
+  (lib (name "CRYSTAL_16MHZ_20PF_DIP")(type "KiCad")(uri "${KIPRJMOD}/../Libraries/Footprints/CRYSTAL_16MHZ_20PF_DIP.pretty")(options "")(descr ""))
+  (lib (name "CRYSTAL_327680Hz_12.5PF_SMD")(type "KiCad")(uri "${KIPRJMOD}/../Libraries/Footprints/CRYSTAL_327680Hz_12.5PF_SMD.pretty")(options "")(descr ""))
 )

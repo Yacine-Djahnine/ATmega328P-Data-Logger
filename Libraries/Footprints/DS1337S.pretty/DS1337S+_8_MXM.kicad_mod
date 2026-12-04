@@ -671,7 +671,7 @@
 		(uuid "b75ff54c-c9ba-4c32-a782-d8e1f39352a4")
 	)
 	(embedded_fonts no)
-	(model "C:/Users/ALEM/Desktop/MCU Data Logger/Libraries/3Dmodels/DS1337S+.step"
+	(model "${KIPRJMOD}/../Libraries/3Dmodels/DS1337S+.step"
 		(offset
 			(xyz 0 0 0)
 		)

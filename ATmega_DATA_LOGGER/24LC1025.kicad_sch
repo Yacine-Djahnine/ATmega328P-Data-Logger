@@ -2,7 +2,7 @@
 	(version 20250114)
 	(generator "eeschema")
 	(generator_version "9.0")
-	(uuid "633b416a-a425-40b9-a13e-7493042d7cd1")
+	(uuid "4ebea451-a81c-47bc-857a-fc7aefb4ec95")
 	(paper "A4")
 	(title_block
 		(title "${project_name}")
@@ -1232,7 +1232,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
 			(at 105.41 96.52 0)
 			(effects
 				(font
@@ -1386,7 +1386,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
 			(at 156.21 97.79 0)
 			(effects
 				(font
@@ -1537,7 +1537,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 			(at 230.378 96.52 90)
 			(effects
 				(font
@@ -1696,7 +1696,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 			(at 224.028 96.52 90)
 			(effects
 				(font
