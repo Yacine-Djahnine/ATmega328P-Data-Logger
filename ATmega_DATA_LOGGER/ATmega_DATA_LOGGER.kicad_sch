@@ -22,15 +22,51 @@
 	(bus_alias "SPI_BUS"
 		(members "MOSI" "MISO" "SS" "SCK")
 	)
+	(junction
+		(at 116.84 95.25)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "63509462-e462-43b1-b513-bba2a16829f9")
+	)
 	(bus
 		(pts
-			(xy 100.33 95.25) (xy 124.46 95.25)
+			(xy 125.73 128.27) (xy 116.84 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "20f7274a-3654-4209-891e-21e47e12b40e")
+	)
+	(bus
+		(pts
+			(xy 116.84 95.25) (xy 124.46 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7a4c4768-d170-4f16-b2b8-081739b28703")
+	)
+	(bus
+		(pts
+			(xy 100.33 95.25) (xy 116.84 95.25)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "7d248b40-c44a-4204-9187-83e90c8244c9")
+	)
+	(bus
+		(pts
+			(xy 116.84 128.27) (xy 116.84 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "daa507e9-9aaa-4d65-ba4b-8e826132b66f")
 	)
 	(sheet
 		(at 80.01 82.55)
@@ -81,6 +117,102 @@
 			(project "ATmega_DATA_LOGGER"
 				(path "/6dae9b44-0180-4868-9ba8-a26e33ed43cd"
 					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 125.73 121.92)
+		(size 20.32 21.59)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+			(color 100 0 0 1)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "70d9a5b3-814a-478d-851f-b17f46cd1c07")
+		(property "Sheetname" "EEPROM"
+			(at 125.73 121.2084 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "24LC1025.kicad_sch"
+			(at 125.73 144.0946 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "I2C{I2C_BUS}" passive
+			(at 125.73 128.27 180)
+			(uuid "baf6ffd7-e021-4418-a101-d44cef590d8d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "ATmega_DATA_LOGGER"
+				(path "/6dae9b44-0180-4868-9ba8-a26e33ed43cd"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 173.99 82.55)
+		(size 22.86 21.59)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+			(color 100 0 0 1)
+		)
+		(fill
+			(color 255 253 177 1.0000)
+		)
+		(uuid "d86c7253-2884-47bd-8ae2-e00565b09c20")
+		(property "Sheetname" "Header_Connectors"
+			(at 173.99 81.8384 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Headers.kicad_sch"
+			(at 173.99 104.7246 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "ATmega_DATA_LOGGER"
+				(path "/6dae9b44-0180-4868-9ba8-a26e33ed43cd"
+					(page "5")
 				)
 			)
 		)

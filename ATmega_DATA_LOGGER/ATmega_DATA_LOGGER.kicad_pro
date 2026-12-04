@@ -428,6 +428,14 @@
     [
       "01f16fdf-aedc-4c2b-aefe-a8dd1114fbf7",
       "Real Time Clock"
+    ],
+    [
+      "70d9a5b3-814a-478d-851f-b17f46cd1c07",
+      "EEPROM"
+    ],
+    [
+      "d86c7253-2884-47bd-8ae2-e00565b09c20",
+      "Header_Connectors"
     ]
   ],
   "text_variables": {
