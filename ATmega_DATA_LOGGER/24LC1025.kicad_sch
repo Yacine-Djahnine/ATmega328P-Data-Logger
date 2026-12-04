@@ -2,7 +2,7 @@
 	(version 20250114)
 	(generator "eeschema")
 	(generator_version "9.0")
-	(uuid "9e1f91da-46ec-433e-8426-e4b2573a9ed4")
+	(uuid "3f256398-9998-41cf-b7da-e424180fee9d")
 	(paper "A4")
 	(title_block
 		(title "${project_name}")
@@ -1205,94 +1205,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Memory_EEPROM:24LC1025")
-		(at 105.41 96.52 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "3922ef0d-a0ea-418d-a494-f90aad859692")
-		(property "Reference" "U3"
-			(at 107.5533 86.36 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "24LC1025"
-			(at 107.5533 88.9 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
-			(at 105.41 96.52 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "http://ww1.microchip.com/downloads/en/DeviceDoc/21941B.pdf"
-			(at 105.41 96.52 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "I2C Serial EEPROM, 1024Kb, DIP-8/SOIC-8/TSSOP-8/DFN-8"
-			(at 105.41 96.52 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "4612e778-1dab-4ddd-a702-5dc81b51bc73")
-		)
-		(pin "3"
-			(uuid "fae35e17-6c58-48c1-8b91-a74c8c117e43")
-		)
-		(pin "4"
-			(uuid "34a21078-fa1f-4356-8243-5db83fdd471d")
-		)
-		(pin "2"
-			(uuid "7f1f8534-de16-4b0b-afe1-e69518a24a85")
-		)
-		(pin "8"
-			(uuid "0de43c28-7ef7-4d67-9ef2-c2b642a534c2")
-		)
-		(pin "5"
-			(uuid "a381aa74-14c8-49a0-82c5-8b7d9a546573")
-		)
-		(pin "6"
-			(uuid "bba52357-6ff1-43b2-bc53-7ee92e69421b")
-		)
-		(pin "7"
-			(uuid "299c3465-4eba-4995-8429-a4b96ff4deda")
-		)
-		(instances
-			(project ""
-				(path "/6dae9b44-0180-4868-9ba8-a26e33ed43cd/70d9a5b3-814a-478d-851f-b17f46cd1c07"
-					(reference "U3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:VCC")
 		(at 228.6 90.17 0)
 		(unit 1)
@@ -1413,6 +1325,32 @@
 				(hide yes)
 			)
 		)
+		(property "Purpose" ""
+			(at 156.21 97.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "24LC1025-I/SN"
+			(at 156.21 97.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Price" "$4.02 "
+			(at 156.21 97.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "5"
 			(uuid "9ad9de14-14ec-46dd-ba1a-5076fb3617f4")
 		)
@@ -1507,6 +1445,120 @@
 			(project ""
 				(path "/6dae9b44-0180-4868-9ba8-a26e33ed43cd/70d9a5b3-814a-478d-851f-b17f46cd1c07"
 					(reference "#PWR017")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Memory_EEPROM:24LC1025")
+		(at 105.41 96.52 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "5959254e-526f-470e-85b6-53f35327ae26")
+		(property "Reference" "U3"
+			(at 107.5533 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "24LC1025"
+			(at 107.5533 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+			(at 105.41 96.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "http://ww1.microchip.com/downloads/en/DeviceDoc/21941B.pdf"
+			(at 105.41 96.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "I2C Serial EEPROM, 1024Kb, DIP-8/SOIC-8/TSSOP-8/DFN-8"
+			(at 105.41 96.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Purpose" ""
+			(at 105.41 96.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "24LC1025-I/SN"
+			(at 105.41 96.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Price" "$4.02 "
+			(at 105.41 96.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "5"
+			(uuid "bd8cda62-dde7-4112-bf36-2f568b70cc4a")
+		)
+		(pin "4"
+			(uuid "29c01cfe-4342-4933-bf55-e745a260b5f0")
+		)
+		(pin "1"
+			(uuid "0114e62e-aa2c-4fa3-98c9-878feee8c0e0")
+		)
+		(pin "6"
+			(uuid "b46ec305-c850-4564-8326-2360c8089cc1")
+		)
+		(pin "3"
+			(uuid "30d61097-465b-49b2-88f8-601c1bf373b4")
+		)
+		(pin "2"
+			(uuid "0d9dbfb8-0eae-439a-98af-0714347e71aa")
+		)
+		(pin "8"
+			(uuid "992621c8-a365-4962-838d-fa68ab08fb58")
+		)
+		(pin "7"
+			(uuid "8abff2c6-806a-4452-8e32-ef067efb624b")
+		)
+		(instances
+			(project "ATmega_DATA_LOGGER"
+				(path "/6dae9b44-0180-4868-9ba8-a26e33ed43cd/70d9a5b3-814a-478d-851f-b17f46cd1c07"
+					(reference "U3")
 					(unit 1)
 				)
 			)

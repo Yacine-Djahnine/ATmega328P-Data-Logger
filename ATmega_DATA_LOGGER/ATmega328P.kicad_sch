@@ -4409,6 +4409,33 @@
 				)
 			)
 		)
+		(property "MPN" "ATMEGA328P-AU"
+			(at 74.93 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier" "ATMEGA328P-AU-ND"
+			(at 74.93 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Price" "$2.66"
+			(at 74.93 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "22"
 			(uuid "0e80ac49-5b18-45cd-82a9-6d8eac43dd15")
 		)
