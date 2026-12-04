@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "DS1337S")(type "KiCad")(uri "C:/Users/ALEM/Desktop/MCU Data Logger/Libraries/Footprints/DS1337S.pretty")(options "")(descr ""))
+)

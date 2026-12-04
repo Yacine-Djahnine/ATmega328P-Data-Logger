@@ -22,8 +22,18 @@
 	(bus_alias "SPI_BUS"
 		(members "MOSI" "MISO" "SS" "SCK")
 	)
+	(bus
+		(pts
+			(xy 100.33 95.25) (xy 124.46 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7d248b40-c44a-4204-9187-83e90c8244c9")
+	)
 	(sheet
-		(at 124.46 113.03)
+		(at 80.01 82.55)
 		(size 20.32 24.13)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -40,7 +50,7 @@
 		)
 		(uuid "01f16fdf-aedc-4c2b-aefe-a8dd1114fbf7")
 		(property "Sheetname" "Real Time Clock"
-			(at 124.46 112.2446 0)
+			(at 80.01 81.7646 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -49,12 +59,22 @@
 			)
 		)
 		(property "Sheetfile" "DS1337S_RTC.kicad_sch"
-			(at 124.46 137.8184 0)
+			(at 80.01 107.3384 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left top)
+			)
+		)
+		(pin "I2C{I2C_BUS}" passive
+			(at 100.33 95.25 0)
+			(uuid "85802eab-5229-4bfe-b5fd-c2efdc7f927d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
 		)
 		(instances
